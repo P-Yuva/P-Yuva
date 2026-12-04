@@ -1,5 +1,5 @@
 <h1 align="center">P Yugandhar</h1>
-<p align="center"><b>Machine Learning and Secure Data Systems</b></p>
+<p align="center"><b></b></p>
 <p align="center">M.Tech, Computer Science and Engineering | National Institute of Technology, Warangal</p>
 
 <p align="center">
@@ -13,8 +13,7 @@
 
 I build machine learning and data systems with a security focus: intrusion detection, attribute-based access control and customer analytics.
 
-My projects cover the full machine learning workflow (preprocessing, class-imbalance handling, multi-model training and evaluation) as well as a multi-user web application for secure data sharing. My SQL foundation comes from an Oracle certification and a database internship at Virtusa.
-
+My projects cover the full machine learning workflow (preprocessing, class-imbalance handling, multi-model training and evaluation) as well as a multi-user web application for secure data sharing.
 ## Technical Skills
 
 **Languages**
